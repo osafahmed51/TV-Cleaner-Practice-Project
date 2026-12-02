@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">TV Cleaner</string>
+    <string name="tagline">Keep Your TV Running Smoothly</string>
+    <string name="tagline_sub">Analyze and clean up storage to get more space.</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_app_cache">App Cache</string>
+    <string name="nav_installed_apps">Installed Apps</string>
+    <string name="nav_unused_apps">Unused Apps</string>
+    <string name="nav_storage">Storage</string>
+    <string name="nav_settings">Settings</string>
+    <string name="start_cleanup">Start Cleanup</string>
+    <string name="clear_selected">Clear Selected (%1$d)</string>
+    <string name="cleanup_complete">Cleanup Completed!</string>
+    <string name="cleanup_complete_sub">You\'ve freed up %1$s of storage space.</string>
+    <string name="great">Great!</string>
+</resources>

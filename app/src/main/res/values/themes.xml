@@ -1,0 +1,4 @@
+<resources>
+
+    <style name="Theme.TVCleaner" parent="Theme.AppCompat.DayNight.NoActionBar" />
+</resources>

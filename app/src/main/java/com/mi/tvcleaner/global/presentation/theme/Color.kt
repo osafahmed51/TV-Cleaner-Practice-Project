@@ -1,0 +1,27 @@
+package com.mi.tvcleaner.global.presentation.theme
+
+import androidx.compose.ui.graphics.Color
+
+val NavyBackground = Color(0xFF0A0E1A)
+val NavySurface = Color(0xFF121829)
+val NavyCard = Color(0xFF1A2236)
+val NavyElevated = Color(0xFF232C42)
+val ElectricBlue = Color(0xFF2D7DFF)
+val ElectricBlueSoft = Color(0xFF4B93FF)
+val FocusGlow = Color(0xFF3D8BFF)
+val TextPrimary = Color(0xFFF5F7FF)
+val TextSecondary = Color(0xFFA8B0C4)
+val TextMuted = Color(0xFF7A849C)
+val UsedYellow = Color(0xFFF5C542)
+val ReclaimableYellow = Color(0xFFE8D48A)
+val FreeBlue = Color(0xFF2D7DFF)
+val SuccessGreen = Color(0xFF2ECC71)
+val DangerRed = Color(0xFFE74C3C)
+val BorderSubtle = Color(0xFF2A3348)
+val DisabledButton = Color(0xFF3A4458)
+val CategoryApps = Color(0xFF9B6BFF)
+val CategoryMedia = Color(0xFFE67E22)
+val CategoryDownloads = Color(0xFF5DADE2)
+val CategoryOther = Color(0xFF8B93A7)
+val SoftBlueButton = Color(0xFF7EB6FF)
+val ClearCacheRed = Color(0xFFE85D5D)
